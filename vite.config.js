@@ -4,7 +4,8 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => ({
-  base: mode === 'production' ? '/GPS/' : '/',
+  // Vercel and local builds serve from `/`; GitHub Pages project sites use `/GPS/`.
+  base: mode === 'production' && process.env.GITHUB_ACTIONS === 'true' ? '/GPS/' : '/',
   plugins: [
     react(),
     tailwindcss(),

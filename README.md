@@ -26,6 +26,8 @@ The `Deploy to GitHub Pages` workflow builds and publishes the site when changes
 
 In the repository settings, open **Pages** and set the publishing source to **GitHub Actions**. GitHub Pages for a private repository requires a plan that supports private-repository Pages. The published website is public even if its source repository remains private.
 
+Vercel can deploy the same repository from its root using the Vite preset, `npm run build`, and `dist` as output. It requires no environment variables.
+
 ## School photos
 
 School photographs and logos are stored under `public/`. Gallery entries and school information are maintained in `src/data/schoolData.js`.
