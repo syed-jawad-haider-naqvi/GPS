@@ -482,3 +482,37 @@
 .footer-links>.contact-footer-trigger{font-size:15px!important;color:inherit}
 .footer-links>.contact-footer-trigger:hover{color:var(--accent)}
 @media(max-width:850px){.nav-links>.contact-nav-trigger{padding:8px 0}}
+
+/* Light-theme accent lettering uses maroon; gold remains for fills and icon details. */
+:root[data-theme="light"]{--accent:#84213d;--accent-text:#84213d}
+:root[data-theme="light"] .eyebrow,
+:root[data-theme="light"] .hero-eyebrow,
+:root[data-theme="light"] .hero-content h1 em,
+:root[data-theme="light"] .gallery-intro h1 em,
+:root[data-theme="light"] .story-copy h2 em,
+:root[data-theme="light"] .stats-heading h2 em,
+:root[data-theme="light"] .achievement-inner h2 em,
+:root[data-theme="light"] .visit-copy h2 em,
+:root[data-theme="light"] .text-link,
+:root[data-theme="light"] .event-kicker,
+:root[data-theme="light"] .stat-label,
+:root[data-theme="light"] .achievement-year,
+:root[data-theme="light"] .privacy-page .privacy-lead,
+:root[data-theme="light"] .event-copy h3,
+:root[data-theme="light"] .contribution-row>b,
+:root[data-theme="light"] .detail-chips span{color:var(--accent-text)!important}
+:root[data-theme="light"] .nav-links>a:hover,
+:root[data-theme="light"] .nav-links>button:hover,
+:root[data-theme="light"] .footer-links>a:hover,
+:root[data-theme="light"] .footer-links>.contact-footer-trigger:hover{color:var(--accent-text)!important}
+:root[data-theme="light"] .hero-cta,
+:root[data-theme="light"] .hero-cta:hover{background:var(--accent-text);color:#f8f5ed}
+.stat-icon::after{display:none}
+:root[data-theme="light"] .support-section::before,
+:root[data-theme="light"] .academics-section::after,
+:root[data-theme="light"] .events-section::before{background:#84213d;box-shadow:0 0 0 12px rgba(132,33,61,.05),0 0 32px rgba(132,33,61,.1)}
+:root[data-theme="light"] .achievement-star{color:#84213d;filter:drop-shadow(0 3px 12px rgba(132,33,61,.16))}
+:root[data-theme="light"] .event-art{color:#84213d;background:linear-gradient(145deg,#f2ecdf,#ebe5d8)}
+:root[data-theme="light"] .event-art::before,
+:root[data-theme="light"] .event-art::after,
+:root[data-theme="light"] .event-art-ring{border-color:rgba(132,33,61,.28)}
